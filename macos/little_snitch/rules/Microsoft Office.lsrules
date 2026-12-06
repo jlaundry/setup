@@ -163,8 +163,7 @@
             "notes": "rule 56 - Microsoft 365 Common and Office Online",
             "remote-domains": [
                 "auth.microsoft.com",
-                "msftidentity.com",
-                "msidentity.com"
+                "msftidentity.com"
             ]
         },
         {
@@ -180,7 +179,6 @@
                 "adminwebservice.microsoftonline.com",
                 "api.passwordreset.microsoftonline.com",
                 "autologon.microsoftazuread-sso.com",
-                "becws.microsoftonline.com",
                 "ccs.login.microsoftonline.com",
                 "clientconfig.microsoftonline-p.net",
                 "companymanager.microsoftonline.com",
@@ -195,8 +193,7 @@
                 "logincert.microsoftonline.com",
                 "loginex.microsoftonline.com",
                 "nexus.microsoftonline-p.com",
-                "passwordreset.microsoftonline.com",
-                "provisioningapi.microsoftonline.com"
+                "passwordreset.microsoftonline.com"
             ]
         },
         {
@@ -520,8 +517,7 @@
             "notes": "rule 56 - Microsoft 365 Common and Office Online",
             "remote-domains": [
                 "auth.microsoft.com",
-                "msftidentity.com",
-                "msidentity.com"
+                "msftidentity.com"
             ]
         },
         {
@@ -537,7 +533,6 @@
                 "adminwebservice.microsoftonline.com",
                 "api.passwordreset.microsoftonline.com",
                 "autologon.microsoftazuread-sso.com",
-                "becws.microsoftonline.com",
                 "ccs.login.microsoftonline.com",
                 "clientconfig.microsoftonline-p.net",
                 "companymanager.microsoftonline.com",
@@ -552,8 +547,7 @@
                 "logincert.microsoftonline.com",
                 "loginex.microsoftonline.com",
                 "nexus.microsoftonline-p.com",
-                "passwordreset.microsoftonline.com",
-                "provisioningapi.microsoftonline.com"
+                "passwordreset.microsoftonline.com"
             ]
         },
         {
@@ -877,8 +871,7 @@
             "notes": "rule 56 - Microsoft 365 Common and Office Online",
             "remote-domains": [
                 "auth.microsoft.com",
-                "msftidentity.com",
-                "msidentity.com"
+                "msftidentity.com"
             ]
         },
         {
@@ -894,7 +887,6 @@
                 "adminwebservice.microsoftonline.com",
                 "api.passwordreset.microsoftonline.com",
                 "autologon.microsoftazuread-sso.com",
-                "becws.microsoftonline.com",
                 "ccs.login.microsoftonline.com",
                 "clientconfig.microsoftonline-p.net",
                 "companymanager.microsoftonline.com",
@@ -909,8 +901,7 @@
                 "logincert.microsoftonline.com",
                 "loginex.microsoftonline.com",
                 "nexus.microsoftonline-p.com",
-                "passwordreset.microsoftonline.com",
-                "provisioningapi.microsoftonline.com"
+                "passwordreset.microsoftonline.com"
             ]
         },
         {
@@ -1234,8 +1225,7 @@
             "notes": "rule 56 - Microsoft 365 Common and Office Online",
             "remote-domains": [
                 "auth.microsoft.com",
-                "msftidentity.com",
-                "msidentity.com"
+                "msftidentity.com"
             ]
         },
         {
@@ -1251,7 +1241,6 @@
                 "adminwebservice.microsoftonline.com",
                 "api.passwordreset.microsoftonline.com",
                 "autologon.microsoftazuread-sso.com",
-                "becws.microsoftonline.com",
                 "ccs.login.microsoftonline.com",
                 "clientconfig.microsoftonline-p.net",
                 "companymanager.microsoftonline.com",
@@ -1266,8 +1255,7 @@
                 "logincert.microsoftonline.com",
                 "loginex.microsoftonline.com",
                 "nexus.microsoftonline-p.com",
-                "passwordreset.microsoftonline.com",
-                "provisioningapi.microsoftonline.com"
+                "passwordreset.microsoftonline.com"
             ]
         },
         {
